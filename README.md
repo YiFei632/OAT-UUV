@@ -4,9 +4,9 @@
 
 ### Design of an Underwater Vehicle with Orientation-Adjustable Thrusters
 
-**Yifei Wang<sup>*</sup>, Shihan Kong<sup>*</sup>, Zhanhua Xin, Kaiwei Zhu, and Junzhi Yu**
+**Yifei Wang, Shihan Kong, Zhanhua Xin, Kaiwei Zhu, and Junzhi Yu\***
 
-<sup>*</sup> Equal contribution
+<sup>*</sup> Corresponding Author
 
 [[`Paper`](https://arxiv.org/pdf/2503.19288)] [[`BibTeX`](#black_nib-citation)]
 
